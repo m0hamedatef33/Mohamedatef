@@ -22,9 +22,11 @@ I am a fourth-year Electronics and Communications Engineering student and an R&D
 ## Projects
 
 ### Data Science & Machine Learning
-- [Advertising Sales Prediction](projects/advertising-sales-prediction/) — data preprocessing and linear regression to estimate sales from advertising features.
-- [Polynomial Regression](projects/polynomial-regression/) — comparison of linear and degree-4 polynomial regression on position/salary data.
-- [More dataset practice](projects/) — additional datasets used for analysis and machine-learning exercises.
+- [Advertising Sales Prediction](projects/advertising-sales-prediction/) — regression practice using advertising-channel features.
+- [Polynomial Regression](projects/polynomial-regression/) — comparison of linear and polynomial regression.
+- [Black Friday EDA](projects/black-friday-eda/) — customer demographics, product-category patterns, and missing-value analysis. The supplied file has no purchase amount column.
+- [Adult Census Income](projects/adult-census-income/) — exploratory analysis and a baseline Logistic Regression classifier.
+- [UFO Sightings EDA](projects/ufo-sightings-eda/) — report patterns by time, location, and reported shape.
 
 ### Software & Information Security
 - [Classical Ciphers Lab](projects/classical-ciphers-lab/) — interactive educational application covering nine classical encryption/decryption methods.
