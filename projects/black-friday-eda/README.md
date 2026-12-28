@@ -1,14 +1,15 @@
 # Black Friday — Exploratory Data Analysis
 
-Explores 233,599 customer/product records, including demographic groups, product categories, and missing-value patterns.
+Explores **233,599** customer and product records covering demographic distributions, product-category patterns, and missing-value analysis.
 
-**Important dataset limitation:** the supplied CSV has 11 columns and does not include a purchase amount field. This project therefore does not claim sales, revenue, or transaction-value analysis.
+## Scope Note
+The dataset version analyzed here contains 11 columns without a purchase-amount column, so this study focuses strictly on **customer demographics, category distributions, and data-quality patterns** rather than revenue or transaction-value totals.
 
 ## Run
-Place `black_friday.csv` in this folder, install the packages below, and open the notebook.
+Place `black_friday.csv` in this folder, then run:
 
 ```bash
-pip install pandas numpy matplotlib seaborn jupyter
+pip install -r ../../requirements.txt
 jupyter notebook Black_Friday_EDA.ipynb
 ```
 
