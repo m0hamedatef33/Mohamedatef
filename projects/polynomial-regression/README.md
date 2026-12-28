@@ -1,20 +1,23 @@
 # Polynomial Regression — Position Salaries
 
-A learning exercise comparing simple linear regression with polynomial regression on a position-versus-salary dataset.
+A supervised-learning exercise comparing simple linear regression with degree-4 polynomial regression on a position-versus-salary dataset.
 
 ## Workflow
-- Load position level and salary data.
-- Fit a simple Linear Regression model.
-- Transform the feature matrix with PolynomialFeatures (degree 4).
-- Fit a polynomial regression model.
-- Visualize both fits against the observed data.
-- Compare salary predictions at a selected position level.
+- Load `Position_Salaries.csv` (position level and salary columns).
+- Fit a baseline simple Linear Regression model.
+- Transform features with `PolynomialFeatures(degree=4)` and fit a polynomial regression model.
+- Visualize both regression fits against observed data on a high-resolution grid.
+- Compare salary predictions at a sample position level (`6.5`).
 
-## Expected dataset
-The notebook expects `Position_Salaries.csv`. The uploaded notebook currently points to a Google Drive path, so update the CSV path or place the dataset in the notebook working directory before running it.
+## Run
+Place `Position_Salaries.csv` in this folder, then run:
 
-## Stack
-Python, NumPy, Pandas, Matplotlib, Scikit-learn.
+```bash
+pip install -r ../../requirements.txt
+jupyter notebook Polynomial_Regression.ipynb
+```
+
+Notebook: [Polynomial_Regression.ipynb](Polynomial_Regression.ipynb)
 
 ## Note
-This is a supervised-learning practice notebook, not a production salary-estimation tool.
+This is a supervised-learning practice notebook demonstrating bias-variance and nonlinear curve fitting, not a production salary-estimation tool.
